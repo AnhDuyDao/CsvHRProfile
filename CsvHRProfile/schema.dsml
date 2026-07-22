@@ -1,0 +1,1168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ******************************************************************** -->
+<!-- *                                                                  * -->
+<!-- * IBM confidential                                                 * -->
+<!-- *                                                                  * -->
+<!-- * OCO source materials                                             * -->
+<!-- *                                                                  * -->
+<!-- * (c) Copyright IBM Corp. 2016, 2024                               * -->
+<!-- *                                                                  * -->
+<!-- * the source code for this program is not published or otherwise   * -->
+<!-- * divested of its trade secrets, irrespective of what has been     * -->
+<!-- * deposited with the u.s. copyright office.                        * -->
+<!-- *                                                                  * -->
+<!-- ******************************************************************** -->
+<dsml>
+  <!-- ******************************************************** -->
+  <!-- Schema supported by the SAP HR Feed Adapter              -->
+  <!-- ******************************************************** -->
+
+  <directory-schema>
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRService (1.3.6.1.4.1.6054.3.181.1.2) [Attribute OID range - 1 to 9]                                 -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrtargetclient                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrtargetclient</name>
+      <description>specific sap client being accessed by agent</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.1</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrloginid                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrloginid</name>
+      <description>agent designed login account</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.2</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrhostname                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrhostname</name>
+      <description>ip address or fully qualified domain name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.3</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrsysnr                                             -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrsysnr</name>
+      <description>system number of host</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.4</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrsearchpsiterateprexsl                             -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrsearchpsiterateprexsl</name>
+      <description>Base XSL stylesheets for recon requests</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.5</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrsearchpsiteratepostxsl                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrsearchpsiteratepostxsl</name>
+      <description>Base XSL stylesheets for recon requests</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.6</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrdisablealcache                                    -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrdisablealcache</name>
+      <description>Dispatcher configuration to disable AL caching</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.7</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphralfilesystempath                                  -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphralfilesystempath</name>
+      <description>System path that contains the assembly lines</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.8</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrmaxconnectioncount                                -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrmaxconnectioncount</name>
+      <description>Maximum number of dispatcher connections</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.9</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRAccount (1.3.6.1.4.1.6054.3.181.1.1) [Attribute OID range - 10 to 23]                               -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrgivenname                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrgivenname</name>
+      <description>Given Name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.10</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrlastname                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrlastname</name>
+      <description>Last Name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.11</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrgender                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrgender</name>
+      <description>Gender</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.12</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrdob                                               -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrdob</name>
+      <description>Date of Birth</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.13</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrbirthplace                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrbirthplace</name>
+      <description>Place of Birth</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.14</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrbirthcountry                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrbirthcountry</name>
+      <description>Country of Birth</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.15</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrnation                                            -->
+    <!-- ******************************************************** -->
+    <!--Commenting for time being -->
+    <!--attribute-type single-value="true">
+		<name>ersaphrnation</name>
+		<description>Nation</description>
+		<object-identifier>1.3.6.1.4.1.6054.3.181.2.16</object-identifier>
+		<syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+	</attribute-type-->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrzipcode                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrzipcode</name>
+      <description>Zip Code</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.17</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcountry                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcountry</name>
+      <description>Country</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.18</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrphoneno                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrphoneno</name>
+      <description>Phone Number</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.19</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphraddress                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphraddress</name>
+      <description>Address</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.20</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcity                                              -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcity</name>
+      <description>City</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.21</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphremailid                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="false">
+      <name>ersaphremailid</name>
+      <description>Email Id</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.22</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpersonou                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="false">
+      <name>ersaphrpersonou</name>
+      <description>Organizational Unit</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.23</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHROrgList (1.3.6.1.4.1.6054.3.181.1.3) [Attribute OID range - 24 to 26]                               -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgid                                             -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgid</name>
+      <description>Organizational Unit ID</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.24</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgname                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgname</name>
+      <description>Organizational Unit Name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.25</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgdesc                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgdesc</name>
+      <description>Organizational Unit Description</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.26</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRService (1.3.6.1.4.1.6054.3.181.1.2) [Attribute OID range - 27 to 50]                               -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrlanguage                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrlanguage</name>
+      <description>language</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.27</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrdebug                                             -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrdebug</name>
+      <description>Enable debugging in ITDI AL Components</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.28</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphroptrfcparam                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphroptrfcparam</name>
+      <description>Optional RFC Connection Parameters</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.29</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrgwhost                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrgwhost</name>
+      <description>gateway host ip address</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.30</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsoffsettype                                     -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrabsoffsettype</name>
+      <description>Absence offset type</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.31</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsstartdate                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrabsstartdate</name>
+      <description>Absence Start Date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.32</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsenddate                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrabsenddate</name>
+      <description>Absence End Date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.33</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsstartdateoffset                                -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrabsstartdateoffset</name>
+      <description>Absence Start Date Offset</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.34</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.27</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsenddateoffset                                  -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrabsenddateoffset</name>
+      <description>Absence End Date Offset</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.35</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.27</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphruseempattabsbapi                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphruseempattabsbapi</name>
+      <description>Use BAPI_EMPATTABS_GETLIST</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.36</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRAccount (1.3.6.1.4.1.6054.3.181.1.1) [Attribute OID range - 51 to 250]                              -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrnickname                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrnickname</name>
+      <description>Nickname</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.51</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrinitials                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrinitials</name>
+      <description>Initials</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.52</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrfullname                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrfullname</name>
+      <description>Full Name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.53</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrlegperson                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrlegperson</name>
+      <description>Leg. Person</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.54</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphradmingrp                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphradmingrp</name>
+      <description>Admin Group</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.55</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpersadmin                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrpersadmin</name>
+      <description>Pers Admin</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.56</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrsupervisor                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrsupervisor</name>
+      <description>Supervisor</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.57</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrstartdate                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrstartdate</name>
+      <description>Start Date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.58</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrenddate                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrenddate</name>
+      <description>End Date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.59</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrentrydate                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrentrydate</name>
+      <description>Entry Date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.60</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrleavingdate                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrleavingdate</name>
+      <description>Leaving date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.61</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrabsences                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="false">
+      <name>ersaphrabsences</name>
+      <description>Absences</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.62</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrempstatus                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrempstatus</name>
+      <description>Employment Status</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.63</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrdistrict                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrdistrict</name>
+      <description>District</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.64</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpersoncurrou                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="false">
+      <name>ersaphrpersoncurrou</name>
+      <description>Current Organizational Unit</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.65</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRCostCenter (1.3.6.1.4.1.6054.3.181.1.4) [Attribute OID range - 251 to 255]                          -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcc                                                -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcc</name>
+      <description>Cost center</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.251</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrccgenname                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrccgenname</name>
+      <description>General name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.252</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrccvaltodt                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrccvaltodt</name>
+      <description>Valid to date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.253</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRCompany (1.3.6.1.4.1.6054.3.181.1.5) [Attribute OID range - 256 to 260]                             -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcocode                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcocode</name>
+      <description>Company code</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.256</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrconame                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrconame</name>
+      <description>Company name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.257</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRPersArea (1.3.6.1.4.1.6054.3.181.1.6) [Attribute OID range - 261 to 265]                            -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpersarea                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrpersarea</name>
+      <description>Personnel area</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.261</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpersareatxt                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrpersareatxt</name>
+      <description>Personnel area text</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.262</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRPersSubarea (1.3.6.1.4.1.6054.3.181.1.7) [Attribute OID range - 266 to 270]                         -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrperssubareakey                                    -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrperssubareakey</name>
+      <description>Personnel subarea key (persarea-perssubarea)</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.266</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrperssubarea                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrperssubarea</name>
+      <description>Personnel subarea</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.267</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrperssubareatxt                                    -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrperssubareatxt</name>
+      <description>Personnel subarea text</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.268</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRBusArea (1.3.6.1.4.1.6054.3.181.1.8) [Attribute OID range - 271 to 275]                             -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrbusarea                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrbusarea</name>
+      <description>Business area</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.271</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrbusareadesc                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrbusareadesc</name>
+      <description>Business area description</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.272</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHREmpGroup (1.3.6.1.4.1.6054.3.181.1.9) [Attribute OID range - 276 to 280]                            -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrempgrp                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrempgrp</name>
+      <description>Employee group</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.276</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrempgrpname                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrempgrpname</name>
+      <description>Employee group name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.277</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHREmpSubgroup (1.3.6.1.4.1.6054.3.181.1.10) [Attribute OID range - 281 to 285]                        -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrempsubgrp                                         -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrempsubgrp</name>
+      <description>Employee subgroup</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.281</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrempsubgrpname                                     -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrempsubgrpname</name>
+      <description>Employee subgroup name</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.282</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRContract (1.3.6.1.4.1.6054.3.181.1.11) [Attribute OID range - 286 to 290]                           -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcontract                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcontract</name>
+      <description>Work contract</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.286</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrcontracttxt                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrcontracttxt</name>
+      <description>Work contract text</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.287</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRPosition (1.3.6.1.4.1.6054.3.181.1.12) [Attribute OID range - 291 to 295]                           -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrpos                                               -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrpos</name>
+      <description>Position</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.291</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrposshorttxt                                       -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrposshorttxt</name>
+      <description>Position short text</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.292</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrposobjtype                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrposobjtype</name>
+      <description>Position object type</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.293</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrposstartdate                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrposstartdate</name>
+      <description>Position start date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.294</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrposenddate                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrposenddate</name>
+      <description>Position end date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.295</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHRJob (1.3.6.1.4.1.6054.3.181.1.13) [Attribute OID range - 296 to 300]                                -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrjob                                               -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrjob</name>
+      <description>Job</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.296</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrjobtitle                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrjobtitle</name>
+      <description>Job title</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.297</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrjobstartdate                                      -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrjobstartdate</name>
+      <description>Job start date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.298</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrjobenddate                                        -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrjobenddate</name>
+      <description>Job end date</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.299</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.24</syntax>
+    </attribute-type>
+
+    <!-- ************************************************************************************************************************ -->
+    <!-- Object Class: erSapHROrganization (1.3.6.1.4.1.6054.3.181.1.14) [Attribute OID range - 301 to 305]                       -->
+    <!-- ************************************************************************************************************************ -->
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgkey                                            -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgkey</name>
+      <description>Organization key</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.301</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorghirar                                          -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorghirar</name>
+      <description>Organization hierarchy</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.302</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgtype                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgtype</name>
+      <description>Organization type</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.303</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- ersaphrorgabbr                                           -->
+    <!-- ******************************************************** -->
+    <attribute-type single-value="true">
+      <name>ersaphrorgabbr</name>
+      <description>Organization abbreviation</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.2.304</object-identifier>
+      <syntax>1.3.6.1.4.1.1466.115.121.1.15</syntax>
+    </attribute-type>
+
+    <!-- ******************************************************** -->
+    <!-- erCsvHRAccount Class                                     -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erCsvHRAccount</name>
+      <description>Sap HR Account class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.1</object-identifier>
+      <attribute ref="eruid" required="true" />
+      <attribute ref="ersaphrgivenname" required="false" />
+      <attribute ref="ersaphrlastname" required="false" />
+      <attribute ref="ersaphrgender" required="false" />
+      <attribute ref="ersaphrdob" required="false" />
+      <attribute ref="ersaphrbirthplace" required="false" />
+      <attribute ref="ersaphrbirthcountry" required="false" />
+      <!--attribute ref="ersaphrnation" required="false" /-->
+      <attribute ref="ersaphrzipcode" required="false" />
+      <attribute ref="ersaphrcountry" required="false" />
+      <attribute ref="ersaphrphoneno" required="false" />
+      <attribute ref="ersaphraddress" required="false" />
+      <attribute ref="ersaphrcity" required="false" />
+      <attribute ref="ersaphrdistrict" required="false" />
+      <attribute ref="ersaphremailid" required="false" />
+      <attribute ref="ersaphrpersoncurrou" required="false" />
+      <attribute ref="ersaphrpersonou" required="false" />
+      <attribute ref="ersaphrnickname" required="false" />
+      <attribute ref="ersaphrinitials" required="false" />
+      <attribute ref="ersaphrfullname" required="false" />
+      <attribute ref="ersaphrlanguage" required="false" />
+      <attribute ref="ersaphrcocode" required="false" />
+      <attribute ref="ersaphrpersarea" required="false" />
+      <attribute ref="ersaphrperssubarea" required="false" />
+      <attribute ref="ersaphrperssubareakey" required="false" />
+      <attribute ref="ersaphrbusarea" required="false" />
+      <attribute ref="ersaphrcc" required="false" />
+      <attribute ref="ersaphrlegperson" required="false" />
+      <attribute ref="ersaphrempgrp" required="false" />
+      <attribute ref="ersaphrempsubgrp" required="false" />
+      <attribute ref="ersaphrcontract" required="false" />
+      <attribute ref="ersaphrpos" required="false" />
+      <attribute ref="ersaphrjob" required="false" />
+      <attribute ref="ersaphrorgkey" required="false" />
+      <attribute ref="ersaphradmingrp" required="false" />
+      <attribute ref="ersaphrpersadmin" required="false" />
+      <attribute ref="ersaphrsupervisor" required="false" />
+      <attribute ref="ersaphrstartdate" required="false" />
+      <attribute ref="ersaphrenddate" required="false" />
+      <attribute ref="ersaphrentrydate" required="false" />
+      <attribute ref="ersaphrleavingdate" required="false" />
+      <attribute ref="ersaphrabsences" required="false" />
+      <attribute ref="ersaphrempstatus" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erCsvHRService Class                                     -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erCsvHRService</name>
+      <description>class representing a  a RMI service provider for sap.</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.2</object-identifier>
+      <attribute ref="eritdiurl" required="false" />
+      <attribute ref="description" required="false" />
+      <attribute ref="ersaphrtargetclient" required="false" />
+      <attribute ref="ersaphrloginid" required="false" />
+      <attribute ref="erservicepwd1" required="false" />
+      <attribute ref="ersaphrhostname" required="false" />
+      <attribute ref="ersaphrsysnr" required="false" />
+      <attribute ref="ersaphrsearchpsiterateprexsl" required="false" />
+      <attribute ref="ersaphrsearchpsiteratepostxsl" required="false" />
+      <attribute ref="ersaphrdisablealcache" required="false" />
+      <attribute ref="ersaphralfilesystempath" required="false" />
+      <attribute ref="ersaphrmaxconnectioncount" required="false" />
+      <attribute ref="ersaphrlanguage" required="false" />
+      <attribute ref="ersaphrdebug" required="false" />
+      <attribute ref="ersaphroptrfcparam" required="false" />
+      <attribute ref="ersaphrgwhost" required="false" />
+      <attribute ref="ersaphrabsoffsettype" required="false" />
+      <attribute ref="ersaphrabsstartdate" required="false" />
+      <attribute ref="ersaphrabsenddate" required="false" />
+      <attribute ref="ersaphrabsstartdateoffset" required="false" />
+      <attribute ref="ersaphrabsenddateoffset" required="false" />
+      <attribute ref="ersaphruseempattabsbapi" required="false" />
+      <!--  Dispatcher Attributes -->
+      <attribute ref="erAdapterVersion" required="false" />
+      <attribute ref="erAdapterResourceStatus" required="false" />
+      <attribute ref="erAdapterLastStatusTime" required="false" />
+      <attribute ref="erAdapterPlatform" required="false" />
+      <attribute ref="erAdapterAccount" required="false" />
+      <attribute ref="erAdapterUpTime" required="false" />
+      <attribute ref="erAdapterMemory" required="false" />
+      <attribute ref="erAdapterProfileVersion" required="false" />
+      <attribute ref="erAdapterTdiVersion" required="false" />
+      <attribute ref="erAdapterDispatcherVersion" required="false" />
+      <!-- HR Feed Setting Attributes -->
+      <!-- erUseWorkflow: HR Setting - Use workflow.-->
+      <attribute ref="erUseWorkflow" required="false" />
+      <!-- erEvaluateSoD: HR Setting - Evaulate separation of duty.-->
+      <attribute ref="erEvaluateSoD" required="false" />
+      <!-- erPlacementRule: HR Setting - Placement rule for person.-->
+      <attribute ref="erPlacementRule" required="false" />
+      <!-- erPersonProfileName: HR Setting - Profile for person creation.-->
+      <attribute ref="erPersonProfileName" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHROrgList Class                                     -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHROrgList</name>
+      <description>Sap HR Organization Unit class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.3</object-identifier>
+      <attribute ref="ersaphrorgid" required="true" />
+      <attribute ref="ersaphrorgname" required="false" />
+      <attribute ref="ersaphrorgdesc" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRCostCenter Class                                  -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRCostCenter</name>
+      <description>Sap HR Cost Center class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.4</object-identifier>
+      <attribute ref="ersaphrcc" required="true" />
+      <attribute ref="ersaphrccgenname" required="false" />
+      <attribute ref="ersaphrccvaltodt" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRCompany Class                                     -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRCompany</name>
+      <description>Sap HR Company class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.5</object-identifier>
+      <attribute ref="ersaphrcocode" required="true" />
+      <attribute ref="ersaphrconame" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRPersArea Class                                    -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRPersArea</name>
+      <description>Sap HR Personnel Area class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.6</object-identifier>
+      <attribute ref="ersaphrpersarea" required="true" />
+      <attribute ref="ersaphrpersareatxt" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRPersSubarea Class                                 -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRPersSubarea</name>
+      <description>Sap HR Personnel Subarea class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.7</object-identifier>
+      <attribute ref="ersaphrperssubareakey" required="true" />
+      <attribute ref="ersaphrpersarea" required="true" />
+      <attribute ref="ersaphrperssubarea" required="false" />
+      <attribute ref="ersaphrperssubareatxt" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRBusArea Class                                     -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRBusArea</name>
+      <description>Sap HR Business Area class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.8</object-identifier>
+      <attribute ref="ersaphrbusarea" required="true" />
+      <attribute ref="ersaphrbusareadesc" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHREmpGroup Class                                    -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHREmpGroup</name>
+      <description>Sap HR Employee Group class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.9</object-identifier>
+      <attribute ref="ersaphrempgrp" required="true" />
+      <attribute ref="ersaphrempgrpname" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHREmpSubgroup Class                                 -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHREmpSubgroup</name>
+      <description>Sap HR Employee Subgroup class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.10</object-identifier>
+      <attribute ref="ersaphrempsubgrp" required="true" />
+      <attribute ref="ersaphrempsubgrpname" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRContract Class                                    -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRContract</name>
+      <description>Sap HR Contract class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.11</object-identifier>
+      <attribute ref="ersaphrcontract" required="true" />
+      <attribute ref="ersaphrcontracttxt" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRPosition Class                                    -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRPosition</name>
+      <description>Sap HR Position class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.12</object-identifier>
+      <attribute ref="ersaphrpos" required="true" />
+      <attribute ref="ersaphrposshorttxt" required="false" />
+      <attribute ref="ersaphrposobjtype" required="false" />
+      <attribute ref="ersaphrposstartdate" required="false" />
+      <attribute ref="ersaphrposenddate" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHRJob Class                                         -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHRJob</name>
+      <description>Sap HR Job class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.13</object-identifier>
+      <attribute ref="ersaphrjob" required="true" />
+      <attribute ref="ersaphrjobtitle" required="false" />
+      <attribute ref="ersaphrjobstartdate" required="false" />
+      <attribute ref="ersaphrjobenddate" required="false" />
+    </class>
+
+    <!-- ******************************************************** -->
+    <!-- erSapHROrganization Class                                -->
+    <!-- ******************************************************** -->
+
+    <class superior="top">
+      <name>erSapHROrganization</name>
+      <description>Sap HR Organization class</description>
+      <object-identifier>1.3.6.1.4.1.6054.3.181.1.14</object-identifier>
+      <attribute ref="ersaphrorgkey" required="true" />
+      <attribute ref="ersaphrorghirar" required="false" />
+      <attribute ref="ersaphrorgtype" required="false" />
+      <attribute ref="ersaphrorgabbr" required="false" />
+      <attribute ref="ersaphrorgname" required="false" />
+    </class>
+
+  </directory-schema>
+</dsml>

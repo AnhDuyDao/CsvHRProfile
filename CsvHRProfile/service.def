@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- ******************************************************** -->
+<!-- IBM Confidential                                         -->
+<!--                                                          -->
+<!-- OCO Source Materials                                     -->
+<!--                                                          -->
+<!-- (C) COPYRIGHT IBM Corp. 2008, 2023                       -->
+<!--                                                          -->
+<!-- The source code for this program is not published or     -->
+<!-- otherwise divested of its trade secrets, irrespective    -->
+<!-- of what has been deposited with the U.S. Copyright       -->
+<!-- Office.                                                  -->
+<!-- ******************************************************** -->
+
+<Service erserviceproviderfactory="com.ibm.itim.remoteservices.provider.itdiprovider.ItdiServiceProviderFactory" name="CsvHRProfile"
+  xmlns:svc="urn:com:ibm:itim:service:1"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:com:ibm:itim:service:1 service.xsd ">
+  <type name="erCsvHRService" category="service" location="schema.dsml" profile="CsvHRProfile">
+    <key>
+      <field>erservicename</field>
+    </key>
+    <!-- <form location="erSapHRService.xml" /> -->
+  </type>
+  <type name="erCsvHRAccount" category="person" location="schema.dsml" profile="CsvHRPerson">
+    <key>
+      <field>eruid</field>
+    </key>
+    <!-- <form location="erSapHRPerson.xml" /> -->
+  </type>
+  <!-- <operation cn="SapHRTest">
+		<name>test</name>
+		<description>	Test operation is supported by this AL </description>
+		<dispatcherParameter name="client" source="ersaphrtargetclient"></dispatcherParameter>
+		<dispatcherParameter name="user" source="ersaphrloginid"></dispatcherParameter>
+		<dispatcherParameter name="passwd" source="erservicepwd1"></dispatcherParameter>
+		<dispatcherParameter name="ashost" source="ersaphrhostname"></dispatcherParameter>
+		<dispatcherParameter name="sysnr" source="ersaphrsysnr"></dispatcherParameter>
+		<dispatcherParameter name="hradptrflag"> <default>true</default> </dispatcherParameter>
+		<dispatcherParameter name="lang" source="ersaphrlanguage"></dispatcherParameter>
+		<dispatcherParameter name="debug" source="ersaphrdebug"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrgwhost" source="ersaphrgwhost"></dispatcherParameter>
+		<dispatcherParameter name="ersaphroptrfcparam" source="ersaphroptrfcparam"></dispatcherParameter>
+		<dispatcherParameter name="ersapnwsearchuseriterateprexsl" source="ersaphrsearchpsiterateprexsl"></dispatcherParameter>
+		<dispatcherParameter name="ersapnwsearchuseriteratepostxsl" source="ersaphrsearchpsiteratepostxsl"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsoffsettype" source="ersaphrabsoffsettype"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsstartdate" source="ersaphrabsstartdate"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsenddate" source="ersaphrabsenddate"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsstartdateoffset" source="ersaphrabsstartdateoffset"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsenddateoffset" source="ersaphrabsenddateoffset"></dispatcherParameter>
+		<dispatcherParameter name="ersaphruseempattabsbapi" source="ersaphruseempattabsbapi"></dispatcherParameter>
+		      
+		<dispatcherParameter name="poolID">
+			<default>sapHR/$(SO!ersaphrloginid)/$(SO!ersaphrtargetclient)/$(SO!ersaphrsysnr)/$(SO!ersaphrhostname)/$(SO!ersaphrgwhost)</default>
+		</dispatcherParameter>
+		<dispatcherParameter name="disablealcachperservice" source="ersaphrdisablealcache"></dispatcherParameter>
+		<dispatcherParameter name="ALFileSystemPath" source= "ersaphralfilesystempath"> </dispatcherParameter>
+		<dispatcherParameter name="MaxConnectionCnt"> <default>$(SO!ersaphrmaxconnectioncount)</default>
+		</dispatcherParameter>
+
+		<assemblyLine>SapHRTest.xml</assemblyLine>
+	</operation> -->
+
+  <!-- <operation cn="SapHRSearch">
+		<name>search</name>
+		<description>Search operation is supported with this AL </description>
+
+		<connector name="SearchUser">
+			<dispatcherParameter name="poolID">
+			<default>SearchUser/$(SO!ersaphrloginid)/$(SO!ersaphrtargetclient)/$(SO!ersaphrsysnr)/$(SO!ersaphrhostname)/$(SO!ersaphrgwhost)</default>
+			</dispatcherParameter>
+		</connector>
+
+		<connector name="SearchSupportData">
+			<dispatcherParameter name="poolID">
+				<default>SearchSupportData/$(SO!ersaphrloginid)/$(SO!ersaphrtargetclient)/$(SO!ersaphrsysnr)/$(SO!ersaphrhostname)/$(SO!ersaphrgwhost)</default>
+			</dispatcherParameter>
+			
+		</connector>
+
+		
+		<dispatcherParameter name="client" source="ersaphrtargetclient"></dispatcherParameter>
+		<dispatcherParameter name="user" source="ersaphrloginid"></dispatcherParameter>
+		<dispatcherParameter name="passwd" source="erservicepwd1"></dispatcherParameter>
+		<dispatcherParameter name="ashost" source="ersaphrhostname"></dispatcherParameter>
+		<dispatcherParameter name="sysnr" source="ersaphrsysnr"></dispatcherParameter>
+		<dispatcherParameter name="hradptrflag"><default>true</default> </dispatcherParameter>
+		<dispatcherParameter name="lang" source="ersaphrlanguage"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrgwhost" source="ersaphrgwhost"></dispatcherParameter>
+		<dispatcherParameter name="ersaphroptrfcparam" source="ersaphroptrfcparam"></dispatcherParameter>
+		<dispatcherParameter name="debug" source="ersaphrdebug"></dispatcherParameter>
+		<dispatcherParameter name="ersapnwsearchuseriterateprexsl" source="ersaphrsearchpsiterateprexsl"></dispatcherParameter>
+		<dispatcherParameter name="ersapnwsearchuseriteratepostxsl" source="ersaphrsearchpsiteratepostxsl"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsoffsettype" source="ersaphrabsoffsettype"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsstartdate" source="ersaphrabsstartdate"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsenddate" source="ersaphrabsenddate"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsstartdateoffset" source="ersaphrabsstartdateoffset"></dispatcherParameter>
+		<dispatcherParameter name="ersaphrabsenddateoffset" source="ersaphrabsenddateoffset"></dispatcherParameter>
+		<dispatcherParameter name="ersaphruseempattabsbapi" source="ersaphruseempattabsbapi"></dispatcherParameter>
+		<dispatcherParameter name="searchFilter">	<default>$(OO!searchFilter)</default>	</dispatcherParameter>
+
+		<dispatcherParameter name="poolID">
+			<default>SapHRSearch/$(OO!searchFilter)/$(SO!ersaphrloginid)/$(SO!ersaphrtargetclient)/$(SO!ersaphrsysnr)/$(SO!ersaphrhostname)/$(SO!ersaphrgwhost)</default>
+		</dispatcherParameter>
+		
+		<dispatcherParameter name="disablealcachperservice" source="ersaphrdisablealcache"></dispatcherParameter>
+		<dispatcherParameter name="ALFileSystemPath" source= "ersaphralfilesystempath"> </dispatcherParameter>
+		<dispatcherParameter name="MaxConnectionCnt"> <default>$(SO!ersaphrmaxconnectioncount)</default> </dispatcherParameter>
+	
+		<assemblyLine>SapHRSearch.xml</assemblyLine>
+	</operation> -->
+
+  <AttributeMap>
+    <Attribute name="cn" value="eruid" profile="person"/>
+  </AttributeMap>
+
+  <!-- <ServiceGroups> 
+         <GroupDefinition profileName="SapOrgProfile"
+             className = "erSapHROrgList"
+             rdnAttribute = "ersaphrorgid"
+             accountAttribute = "ersaphrpersonou"> 
+             <AttributeMap>
+                 <Attribute name = "erGroupId" value = "ersaphrorgid"/>
+                 <Attribute name = "erGroupName"  value = "ersaphrorgname"/>
+                 <Attribute name = "erGroupDescription" value = "ersaphrorgdesc"/>
+             </AttributeMap> 
+        </GroupDefinition>
+    </ServiceGroups> -->
+
+
+
+  <properties>
+    <property name="com.ibm.itim.itdi.properties.RMI_URL" source="erITDIURL">
+      <value>rmi://localhost:1099</value>
+    </property>
+    <property name = "AdapterCategory">
+      <value>System</value>
+    </property>
+    <property name="HR_Target">
+      <value>true</value>
+    </property>
+    <property name="com.ibm.itim.remoteservices.ResourceProperties.READ_ONLY_ADAPTER">
+      <value>true</value>
+    </property>
+    <property name="com.ibm.itim.remoteservices.ResourceProperties.IM_PERSON_TYPE">
+      <value>Person</value>
+    </property>
+  </properties>
+
+
+</Service>
